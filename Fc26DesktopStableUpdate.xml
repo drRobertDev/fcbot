@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-  <version>27.2026.1206.1453</version>
+  <version>27.2026.1212.1028</version>
   <url>https://github.com/drRobertDev/fcbot/raw/main/Fc26DesktopStable/FcBotDesktop.zip</url>
   <changelog>https://futbotmanager.com/futbotmanager-fc-sniping-amp-autobuyer-bot-changelog/</changelog>
   <mandatory>false</mandatory>
-  <checksum algorithm="MD5">bc0535a63720f3ccda06efbbd2967b4c</checksum>
+  <checksum algorithm="MD5">817425b546007d012d7e1f16eeb7dcf4</checksum>
 </item>
